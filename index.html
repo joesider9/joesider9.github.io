@@ -10,6 +10,8 @@
 <meta property="og:title" content="George Sideratos">
 <meta property="og:description" content="Wind, solar and load forecasting for power systems, from research model to daily operation.">
 <meta property="og:url" content="https://joesider9.github.io/">
+<meta property="og:image" content="https://joesider9.github.io/portrait.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://joesider9.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F1C21'/%3E%3Cpath d='M4 20 14 16 28 6V26L14 16' fill='%2356C6DA' fill-opacity='.45'/%3E%3Cpath d='M4 20 14 16 28 15' fill='none' stroke='%23F3F5F1' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -98,6 +100,12 @@ h1 { margin: 0; font-family: var(--display); font-weight: 800; font-variation-se
 .thesis { margin: 1.6rem 0 0; max-width: 31ch; font-family: var(--display); font-weight: 450; font-variation-settings: "FLAR" 70, "VOLM" 0; font-size: clamp(1.2rem, 1rem + .85vw, 1.5rem); line-height: 1.3; text-wrap: balance; }
 .affil { margin: 1.5rem 0 0; font-family: var(--display); font-size: .95rem; line-height: 1.5; color: var(--muted); }
 .affil b { color: var(--ink); font-weight: 650; }
+.byline { display: flex; align-items: center; gap: 1.15rem; margin: 1.6rem 0 0; }
+.byline .affil { margin: 0; }
+/* Portraits are set in black and white, as author photographs are in a journal. */
+.portrait, .bio-photo { height: auto; aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(1) contrast(1.05); border: 1px solid var(--rule); }
+.portrait { flex: none; width: 5.25rem; }
+.bio-photo { float: left; width: 8rem; margin: .4rem 1.4rem .5rem 0; }
 .links { display: flex; flex-wrap: wrap; gap: .35rem 1.35rem; list-style: none; margin: 1.5rem 0 0; padding: 0; font-family: var(--display); font-size: .95rem; font-weight: 600; }
 
 .fig { margin: 0; --series: var(--wind); }
@@ -261,6 +269,7 @@ footer p { max-width: 80ch; }
   .rail .num { font-size: 1.4rem; }
   .rail .lab br { display: none; }
   .rail .sep { display: inline; }
+  .bio-photo { width: 6.25rem; margin-right: 1.1rem; }
   .tl li, .edu li { grid-template-columns: minmax(0, 1fr); gap: .15rem; }
   .edu li { padding-left: 0; }
   .count { margin-left: 0; }
@@ -295,7 +304,10 @@ footer p { max-width: 80ch; }
       <p class="hero-el" lang="el">Γιώργος Σιδεράτος</p>
       <h1>George Sideratos</h1>
       <p class="thesis">I forecast wind, sun and electricity demand for power systems, and I take the models from research into daily operation.</p>
-      <p class="affil"><b>Senior AI/ML Scientist</b><br>Smart Grids Research Unit (Smart RUE), ICCS<br>National Technical University of Athens</p>
+      <div class="byline">
+        <img class="portrait" src="portrait.jpg" width="480" height="600" alt="Portrait of George Sideratos">
+        <p class="affil"><b>Senior AI/ML Scientist</b><br>Smart Grids Research Unit (Smart RUE), ICCS<br>National Technical University of Athens</p>
+      </div>
       <ul class="links">
         <li><a href="https://scholar.google.com/citations?user=VQcFCgsAAAAJ&amp;hl=en">Google Scholar</a></li>
         <li><a href="https://github.com/joesider9">GitHub</a></li>
@@ -637,7 +649,7 @@ footer p { max-width: 80ch; }
       <h2>Biography and contact</h2>
       <div class="bio">
         <div class="prose">
-          <p><b>George Sideratos</b> received the Diploma in electrical and computer engineering and the Ph.D. degree from the National Technical University of Athens (NTUA), Athens, Greece, in 2002 and 2010, respectively. He is a senior AI/ML scientist with the Smart Grids Research Unit (Smart RUE) of the Institute of Communications and Computer Systems (ICCS), NTUA. He has also worked for the Public Power Corporation, the National Centre for Scientific Research “Demokritos” and Suite5, and from 2019 to 2024 he ran an independent forecasting service for energy suppliers. His research interests include wind and solar power forecasting, load forecasting, probabilistic forecasting and deep learning for multimodal data.</p>
+          <p><img class="bio-photo" src="portrait.jpg" width="480" height="600" alt="George Sideratos" loading="lazy"><b>George Sideratos</b> received the Diploma in electrical and computer engineering and the Ph.D. degree from the National Technical University of Athens (NTUA), Athens, Greece, in 2002 and 2010, respectively. He is a senior AI/ML scientist with the Smart Grids Research Unit (Smart RUE) of the Institute of Communications and Computer Systems (ICCS), NTUA. He has also worked for the Public Power Corporation, the National Centre for Scientific Research “Demokritos” and Suite5, and from 2019 to 2024 he ran an independent forecasting service for energy suppliers. His research interests include wind and solar power forecasting, load forecasting, probabilistic forecasting and deep learning for multimodal data.</p>
           <p>The author is with the Smart Grids Research Unit (Smart RUE), School of Electrical and Computer Engineering, National Technical University of Athens, 9 Iroon Polytechniou St., 15773 Zografou, Athens, Greece.</p>
         </div>
         <dl class="contact">
@@ -660,7 +672,7 @@ footer p { max-width: 80ch; }
 </footer>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"George Sideratos","alternateName":"Γιώργος Σιδεράτος","url":"https://joesider9.github.io/","jobTitle":"Senior AI/ML Scientist","affiliation":{"@type":"Organization","name":"Institute of Communications and Computer Systems, National Technical University of Athens"},"alumniOf":{"@type":"CollegeOrUniversity","name":"National Technical University of Athens"},"knowsAbout":["Wind power forecasting","Solar power forecasting","Load forecasting","Probabilistic forecasting","Deep learning"],"sameAs":["https://scholar.google.com/citations?user=VQcFCgsAAAAJ","https://github.com/joesider9","https://www.linkedin.com/in/george-sideratos-a95ab25/"]}
+{"@context":"https://schema.org","@type":"Person","name":"George Sideratos","alternateName":"Γιώργος Σιδεράτος","url":"https://joesider9.github.io/","image":"https://joesider9.github.io/portrait.jpg","jobTitle":"Senior AI/ML Scientist","affiliation":{"@type":"Organization","name":"Institute of Communications and Computer Systems, National Technical University of Athens"},"alumniOf":{"@type":"CollegeOrUniversity","name":"National Technical University of Athens"},"knowsAbout":["Wind power forecasting","Solar power forecasting","Load forecasting","Probabilistic forecasting","Deep learning"],"sameAs":["https://scholar.google.com/citations?user=VQcFCgsAAAAJ","https://github.com/joesider9","https://www.linkedin.com/in/george-sideratos-a95ab25/"]}
 </script>
 
 <script>
