@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>George Sideratos</title>
 <meta name="claude:search" content="Personal web page of an energy-forecasting scientist, laid out like a journal article with an abstract, numbered sections, figures and a numbered publication list. Visitors read the career summary, switch an illustrative forecast chart between wind, solar and load, and filter the publications by topic and type. It also covers experience, research projects, software, teaching, talks and contact links. A researcher profile, academic homepage or online CV.">
-<meta name="description" content="George Sideratos, senior AI/ML scientist at Smart RUE (ICCS, National Technical University of Athens). Wind, solar and load forecasting for power systems: experience, research projects, software and publications.">
+<meta name="description" content="George Sideratos, senior AI/ML scientist, founder of 4cast-team and researcher at Smart RUE (ICCS, National Technical University of Athens). Wind, solar and load forecasting for power systems: experience, research projects, software and publications.">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="George Sideratos">
 <meta property="og:description" content="Wind, solar and load forecasting for power systems, from research model to daily operation.">
@@ -199,6 +199,11 @@ h3 { margin: 0; font-family: var(--display); font-weight: 680; font-size: 1.125r
 .repos .name { font: 650 1rem/1.4 var(--display); overflow-wrap: anywhere; }
 .repos .tech { font: 500 .8rem/1.4 var(--display); color: var(--muted); white-space: nowrap; }
 
+/* Table II sits under the repositories */
+.tbl.areas { max-width: none; margin-top: 2.75rem; }
+.tbl.areas th { width: 17rem; padding-right: 2rem; font-weight: 650; color: var(--ink); }
+.tbl.areas td { font-weight: 450; line-height: 1.5; }
+
 /* V. Teaching and talks */
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 3rem; }
 .two .sub { margin-top: 0; }
@@ -262,6 +267,9 @@ footer p { max-width: 80ch; }
   .chain { display: grid; gap: .25rem; }
   .chain li + li::before { margin-inline: 0 .5rem; }
   .readout { min-height: 2.7em; }
+  .tbl.areas th, .tbl.areas td { display: block; width: auto; padding-right: .2rem; }
+  .tbl.areas th { padding-bottom: .15rem; }
+  .tbl.areas td { border-top: 0; padding-top: 0; }
 }
 @media (max-width: 48rem) {
   .sec { grid-template-columns: minmax(0, 1fr); }
@@ -306,7 +314,7 @@ footer p { max-width: 80ch; }
       <p class="thesis">I forecast wind, sun and electricity demand for power systems, and I take the models from research into daily operation.</p>
       <div class="byline">
         <img class="portrait" src="portrait.jpg" width="480" height="600" alt="Portrait of George Sideratos">
-        <p class="affil"><b>Senior AI/ML Scientist</b><br>Smart Grids Research Unit (Smart RUE), ICCS<br>National Technical University of Athens</p>
+        <p class="affil"><b>Senior AI/ML Scientist</b><br><b>Founder, 4cast-team</b><br>Smart Grids Research Unit (Smart RUE), ICCS<br>National Technical University of Athens</p>
       </div>
       <ul class="links">
         <li><a href="https://scholar.google.com/citations?user=VQcFCgsAAAAJ&amp;hl=en">Google Scholar</a></li>
@@ -344,22 +352,23 @@ footer p { max-width: 80ch; }
     <div class="rail"><span class="lab">Athens, Greece<span class="sep"> · </span><br>Updated December 2026</span></div>
     <div class="abs">
       <div class="prose">
-        <p class="abstract"><b><i>Abstract</i>—</b>I am a senior AI/ML scientist at the Smart Grids Research Unit (Smart RUE) of ICCS at the National Technical University of Athens. Since 2002 I have built forecasting models for wind power, solar power and electricity demand, and I have put them into operation at grid operators, at the Public Power Corporation and for commercial energy suppliers. My 2007 paper on wind power forecasting has been cited <mark>more than 860 times</mark>. Today I combine time series, numerical weather predictions and satellite imagery in multimodal deep learning models, and I lead the development of eForecast, a pipeline for building and evaluating such forecasts.</p>
-        <p class="terms"><b><i>Index Terms</i>—</b>Wind power forecasting, solar nowcasting, load forecasting, probabilistic forecasting, multimodal deep learning, time-series foundation models, radial basis function networks, fuzzy clustering, graph neural networks, production ML systems.</p>
+        <p class="abstract"><b><i>Abstract</i>—</b>I am a senior AI/ML scientist and the founder of 4cast-team, my own company in Athens, which builds forecasting systems for grid operators and energy companies. I also work with the Smart Grids Research Unit (Smart RUE) of ICCS at the National Technical University of Athens. Since 2002 I have built forecasting models for wind power, solar power and electricity demand, and I have put them into operation for the Greek transmission system operator (IPTO), the Public Power Corporation and commercial energy suppliers. My 2007 paper on wind power forecasting has been cited <mark>more than 860 times</mark>. Today I combine time series, numerical weather predictions and satellite imagery in multimodal deep learning models. I handle every stage of the work, from model research and design to production deployment, and I develop eForecast, an application for building and evaluating such forecasts.</p>
+        <p class="terms"><b><i>Index Terms</i>—</b>Wind power forecasting, solar nowcasting, load forecasting, probabilistic forecasting, multimodal deep learning, satellite imagery, time-series foundation models, radial basis function networks, fuzzy and deep clustering, graph neural networks, production ML systems.</p>
       </div>
       <div>
         <table class="tbl">
           <caption>Table I <span>The record in numbers</span></caption>
           <tbody>
             <tr><th scope="row">Building forecasting models since</th><td>2002</td></tr>
-            <tr><th scope="row">Citations and h-index</th><td>2,066 and 12</td></tr>
-            <tr><th scope="row">Most-cited paper</th><td>866 citations <a href="#ref-19">[19]</a></td></tr>
+            <tr><th scope="row">Citations and h-index</th><td>2,069 and 12</td></tr>
+            <tr><th scope="row">Most-cited paper</th><td>869 citations <a href="#ref-19">[19]</a></td></tr>
             <tr><th scope="row">Journal articles and conference papers</th><td>10 and 12</td></tr>
             <tr><th scope="row">Plants covered by deployed models</th><td>179 wind farms, 93 PV plants</td></tr>
+            <tr><th scope="row">Load forecast error, 2020–2024</th><td>2.60% MAPE (IPTO forecast: 3.57%)</td></tr>
             <tr><th scope="row">EU-funded research projects</th><td>9</td></tr>
           </tbody>
         </table>
-        <p class="note">Citation figures from Google Scholar, 8 December 2026.</p>
+        <p class="note">Citation figures from Google Scholar, 14 December 2026. MAPE is the mean absolute percentage error; the comparison is with IPTO's published load forecasts.</p>
       </div>
     </div>
   </section>
@@ -368,37 +377,37 @@ footer p { max-width: 80ch; }
     <div class="rail"><span class="num">I.</span></div>
     <div>
       <h2>Current work</h2>
-      <p class="lede">My work at Smart RUE sits where forecasting research meets systems that have to run every day. These are the problems on my desk now.</p>
+      <p class="lede">My work sits where forecasting research meets systems that have to run every day. Through 4cast-team I build and deploy those systems for grid operators and energy companies; with Smart RUE I do the research behind them. These are the problems on my desk now.</p>
       <ol class="work">
         <li>
           <p class="kind"><span><i class="dot wind"></i>Wind</span></p>
           <h3>Reconstructing curtailed wind power</h3>
-          <p>When the operator limits a wind farm's output, the meter no longer shows what the farm could have produced. I built and deployed models that estimate that missing production for 179 wind farms of the Hellenic transmission system, from minute-level wind measurements at each farm and its neighbours. On three farms with one year of data, the error stays between 3.25% and 6.19% of nominal capacity (NMAE) <a href="#ref-1">[1]</a>.</p>
+          <p>When the operator limits a wind farm's output, the meter no longer shows what the farm could have produced. I designed and deployed an on-premises system for IPTO, the Greek transmission system operator, that estimates that missing production for 179 wind farms from minute-level wind measurements at each farm and its neighbours. The error stays below 5% of nominal capacity (NMAE) at 80% of the evaluated sites. An earlier study of three farms with one year of data reported 3.25% to 6.19% <a href="#ref-1">[1]</a>.</p>
         </li>
         <li>
           <p class="kind"><span><i class="dot wind"></i>Wind</span><span><i class="dot solar"></i>Solar</span></p>
           <h3>Forecasting 179 wind farms and 93 PV plants</h3>
-          <p>A wind and photovoltaic forecasting system that covers 179 wind farms and 93 PV plants. It runs on reusable training and inference pipelines with multi-GPU training and memory-aware batching on CPU and GPU.</p>
+          <p>A second on-premises system for IPTO forecasts 179 wind farms and 93 PV plants. A deep RBF clustering architecture that I designed works with an ensemble of gradient-boosted trees, random forests, bidirectional LSTMs and Transformers for nowcasting and short horizons; for longer horizons an attention-based CNN reads the numerical weather predictions. Four days ahead, NMAE is below 10% at 88% of the wind farms and below 7% at 73% of the PV plants in daylight hours. Training first took more than 24 hours per installation, so I rebuilt the pipelines on Polars and MLflow to use the GPUs better.</p>
         </li>
         <li>
           <p class="kind"><span><i class="dot solar"></i>Solar</span></p>
           <h3>Solar forecasts from satellite images</h3>
-          <p>Four-hour-ahead solar forecasts that fuse Meteosat images with weather predictions and plant measurements through cross-attention and contrastive, CLIP-style training. The fused model improves on models that see only time series and weather data by 22%. Earlier work compared U-Net, vision transformers and YOLO for nowcasting the solar production of the Greek distribution system <a href="#ref-2">[2]</a>.</p>
+          <p>A four-hour-ahead solar forecasting service for the Public Power Corporation (PPC) fuses Meteosat images with weather predictions and plant measurements through cross-attention and contrastive, CLIP-style training. The fused model improves on models that see only time series and weather data by 22%, and its short-term forecasts average 4.49% NMAE in daylight hours. On the way I tested variational autoencoders, optical flow, image segmentation and pretrained vision models such as Pyramid Vision Transformer, ViT-MAE, YOLOv8 and Visformer <a href="#ref-2">[2]</a>.</p>
         </li>
         <li>
           <p class="kind"><span><i class="dot wind"></i>Wind</span><span><i class="dot load"></i>Load</span></p>
           <h3>Foundation and sequence models</h3>
-          <p>TimeGPT, Moirai, TimesFM and TiRex applied to load and wind forecasting, with a Time-GAN that imputes missing measurements. I compared LSTM, sequence-to-sequence, Transformer and Informer models on the Hellenic interconnected system <a href="#ref-4">[4]</a>; a recurrent embedding layer for future unknown inputs improved the Informer load forecasts by 18%.</p>
+          <p>TimeGPT, TiRex and other time-series foundation models as one integrated solution for load and wind power forecasting, beside xLSTM, iTransformer and TimeXer models on time series and weather data. I compared LSTM, sequence-to-sequence, Transformer and Informer models on the Hellenic interconnected system <a href="#ref-4">[4]</a>; a recurrent embedding layer for future unknown inputs improved the Informer load forecasts by 18%.</p>
         </li>
         <li>
           <p class="kind"><span><i class="dot wind"></i>Wind</span></p>
           <h3>Graph neural networks across wind farms</h3>
-          <p>Spatio-temporal graph models, among them A3T-GCN, DCRNN, STGCN and Spacetimeformer, that forecast 179 wind farms jointly. The graph links farms by distance, so each forecast can draw on what neighbouring farms are measuring.</p>
+          <p>Spatio-temporal graph models, among them A3T-GCN, DCRNN, STGCN and Spacetimeformer, that treat 179 wind farms jointly. The graph links farms by distance, so each estimate can draw on what neighbouring farms are measuring. I studied them for reconstructing curtailed power and for forecasting, with a Time-GAN that imputes missing measurements.</p>
         </li>
         <li>
           <p class="kind"><span>Energy markets</span></p>
           <h3>Agents for trading and model selection</h3>
-          <p>A renewable-energy bidding agent with 32 tools for energy traders and analysts, and a retrieval component that searches a vector database for the best predictor to use in an ensemble.</p>
+          <p>A renewable-energy bidding agent with 32 forecasting tools for energy traders and analysts. A second agentic component improves how an ensemble combines its predictors: it searches a vector database and uses AdaLoRA to find the best predictor.</p>
         </li>
       </ol>
     </div>
@@ -412,17 +421,18 @@ footer p { max-width: 80ch; }
         <li>
           <div class="when">2018–now</div>
           <div>
-            <h3>Senior AI/Data Scientist</h3>
-            <p class="org">Institute of Communications and Computer Systems (ICCS), National Technical University of Athens</p>
-            <p>Research and deployment at the Smart Grids Research Unit (Smart RUE). I design the models described above and take end-to-end technical responsibility for them, from data pipelines and multi-GPU training to containerised inference. For the CROSSBOW project I built Docker services that exchange forecasts over RabbitMQ, with MongoDB storage, for transmission operators in the Balkans. I also mentor researchers and students.</p>
+            <h3>Founder, Senior Data Scientist and Applied AI Engineer</h3>
+            <p class="org">4cast-team, Athens</p>
+            <p>AI solutions for grid operators, energy-market players and research demonstrators. Two on-premises platforms run at IPTO: wind-curtailment reconstruction for 179 wind farms, and wind and photovoltaic forecasting for 179 wind farms and 93 PV plants. For PPC I developed the satellite-based solar forecasting service. Both projects were delivered through ICCS.</p>
+            <p>From 2018 to 2024 I built and ran a forecasting service on AWS, with MLflow and Docker, that supplied 15-minute, intraday and day-ahead demand and solar forecasts to commercial energy suppliers, among them Fysiko Aerio Ellados and Volton. Load forecasts evaluated over 2020–2024 reached 2.60% MAPE, against 3.57% for IPTO's published forecasts. Behind all of this is a multimodal PyTorch framework for time series, weather data and satellite images, with reusable training and inference pipelines, multi-GPU training and memory-aware batching on CPU and GPU.</p>
           </div>
         </li>
         <li>
-          <div class="when">2019–2024</div>
+          <div class="when">2018–now</div>
           <div>
-            <h3>Senior Data Scientist, independent</h3>
-            <p class="org">Part-time, Athens</p>
-            <p>Ran a forecasting service on AWS that delivered real-time (15-minute), intra-day and day-ahead load and solar forecasts to commercial energy suppliers, among them Fysiko Aerio Ellados and Volton.</p>
+            <h3>Senior AI/Data Scientist</h3>
+            <p class="org">Institute of Communications and Computer Systems (ICCS), National Technical University of Athens · freelance</p>
+            <p>Research at the Smart Grids Research Unit (Smart RUE). In Smart4RES I developed multi-branch forecasting networks that fuse power series, weather forecasts and satellite-derived irradiance maps. For CROSSBOW I built Docker services that exchange forecasts over RabbitMQ on Kubernetes, with MongoDB storage, for transmission operators in the Balkans. Recent work covers attention-based LSTM and Transformer models for load forecasting, a Time-GAN for missing values and spatio-temporal graph networks for curtailed wind power. An evaluation on the DIEM data platform reported day-ahead NMAE of 4.25% for the wind generation and 1.92% for the solar generation of the Greek system. I also mentor researchers and students.</p>
           </div>
         </li>
         <li>
@@ -430,38 +440,31 @@ footer p { max-width: 80ch; }
           <div>
             <h3>Senior Data Scientist</h3>
             <p class="org">Suite5 Data Intelligence Solutions</p>
-            <p>Built a TensorFlow emotion analyser for a corpus of more than 10 billion tweets, and containerised NLP pipelines on Apache Spark, MongoDB and Docker. Applied hidden Markov models to electricity consumption series to track household activity without intrusive metering.</p>
+            <p>Built a tweet emotion analyser with PySpark, spaCy, Word2Vec and LSTM networks in TensorFlow for a corpus of more than 10 billion messages, and containerised NLP pipelines on Apache Spark, MongoDB and Docker. Applied hidden Markov models to electricity consumption series to track household activity without intrusive metering.</p>
           </div>
         </li>
         <li>
-          <div class="when">2013–2017</div>
+          <div class="when">2010–2017</div>
           <div>
-            <h3>Artificial Intelligence Researcher</h3>
-            <p class="org">ICCS and National Centre for Scientific Research “Demokritos”</p>
-            <p>Smart-grid forecasting for the SuSTAINABLE and iGREENGrid projects. Designed multilayer RBF networks optimised with genetic algorithms, committee methods that combine random forests, Gaussian processes, generalised linear models and MLPs, and a C# forecasting platform for distribution grids. The solar forecasts reached 4% NMAE, and aggregated wind forecasts beyond eight hours improved on persistence by more than 50%.</p>
-          </div>
-        </li>
-        <li>
-          <div class="when">2011–2013</div>
-          <div>
-            <h3>Senior Data Scientist</h3>
-            <p class="org">Public Power Corporation (PPC) and ICCS</p>
-            <p>Long-term electricity-market analysis, portfolio optimisation, risk assessment and load forecasting for PPC's Energy Management Department. A demand forecast for third-party suppliers reached 10.11% MAPE against 14.92% for the existing approach, measured from June to August 2011.</p>
+            <h3>AI Researcher, energy analytics</h3>
+            <p class="org">Freelance for ICCS, the National Centre for Scientific Research “Demokritos” and the Public Power Corporation (PPC)</p>
+            <p>Smart-grid forecasting for the SuSTAINABLE and iGREENGrid projects. At ICCS I designed multilayer RBF networks optimised with genetic algorithms, with adaptive learning, and a C# forecasting platform for load and renewable generation: its solar forecasts reached 4% NMAE, and aggregated wind forecasts beyond eight hours improved on persistence by more than 50%. At “Demokritos” I worked on committee methods that combine random forests, Gaussian processes, generalised linear models and MLPs for distribution-grid load.</p>
+            <p>For PPC's Energy Management Department I did long-term electricity-market analysis, portfolio optimisation, risk assessment and long-term load forecasting, and I built regional renewable forecasting systems tied to the market declarations, with network weights updated by particle swarm optimisation and Kalman and RLS adaptation. A demand forecast for third-party suppliers reached 10.11% MAPE against 14.92% for the existing approach in the 2011 evaluation.</p>
           </div>
         </li>
         <li>
           <div class="when">2002–2010</div>
           <div>
-            <h3>Data Scientist and doctoral researcher</h3>
+            <h3>AI Researcher and Data Scientist</h3>
             <p class="org">ICCS, National Technical University of Athens</p>
-            <p>Developed wind power forecasting methods based on RBF networks, fuzzy logic and self-organising maps, and integrated them into the ANEMOS platform. In SafeWind I built probabilistic forecasts and regime-switching models for extreme events; at the Klim wind farm they cut NMAE by 11.8% to 26.9% against the earlier model across four extreme-event regimes. I also wrote the demand-forecasting software that PPC used from 2008 to 2016, and hybrid RBF and MLP models for substation load in Crete.</p>
+            <p>Developed wind power forecasting methods based on RBF networks, fuzzy logic and self-organising maps, and integrated them into the ANEMOS platform. In SafeWind I built probabilistic forecasts and regime-switching models for weather conditions, with wavelet analysis and RBF networks tuned by genetic algorithms; they cut NMAE by 11.8% to 26.9% against the earlier model across four extreme-event regimes. I also wrote the load-forecasting software that PPC used in operation from 2008 to 2016, and hybrid RBF/MLP and adaptive models for high-voltage substation load in Crete.</p>
           </div>
         </li>
       </ol>
 
       <h3 class="sub">Education</h3>
       <ul class="edu">
-        <li><span class="when">2010</span><span>Ph.D. in Electrical and Computer Engineering, National Technical University of Athens. Thesis: <i>Wind power forecasting using neural networks and fuzzy logic techniques</i>.</span></li>
+        <li><span class="when">2010</span><span>Ph.D. in Electrical Engineering, National Technical University of Athens. Thesis: <i>Wind power forecasting using neural networks and fuzzy logic techniques</i>.</span></li>
         <li><span class="when">2002</span><span>Diploma in Electrical and Computer Engineering, National Technical University of Athens.</span></li>
       </ul>
     </div>
@@ -478,12 +481,12 @@ footer p { max-width: 80ch; }
           <dd>Forecasting algorithms for energy scheduling in microgrids at demonstration sites in Europe and India. Co-author of the project report on forecasting algorithms and of the CIRED 2023 paper <a href="#ref-6">[6]</a>.</dd>
         </div>
         <div>
-          <dt>Smart4RES <span>Horizon 2020</span></dt>
-          <dd>Deep learning for short-term renewable forecasting, and validation of forecasting tools on test cases in Greece's non-interconnected islands.</dd>
+          <dt>Smart4RES <span>Horizon 2020 · 2019–2023</span></dt>
+          <dd>Multi-branch forecasting networks that fuse power time series, weather forecasts and satellite-derived Helios irradiance maps, with image pixels selected by random-forest importance, group lasso, Boruta and SHAP. Adding the satellite maps lowered the average NMAE from 5.01% to 4.61%. The tools were validated on test cases in Greece's non-interconnected islands.</dd>
         </div>
         <div>
-          <dt>CROSSBOW <span>Horizon 2020</span></dt>
-          <dd>Day-ahead wind, solar and load forecasts for the project's RES coordination centre (RES-CC), served by containerised models that communicate over RabbitMQ and store results in MongoDB.</dd>
+          <dt>CROSSBOW <span>Horizon 2020 · 2018–2020</span></dt>
+          <dd>Day-ahead wind, solar and load forecasts for the project's RES coordination centre (RES-CC) and the Balkan transmission operators it serves. Ensemble regressors in TensorFlow run in Docker containers that communicate over RabbitMQ on Kubernetes and store results in MongoDB.</dd>
         </div>
         <div>
           <dt>SuSTAINABLE and iGREENGrid <span>FP7 · 2013–2016</span></dt>
@@ -508,8 +511,8 @@ footer p { max-width: 80ch; }
       <h2>Software</h2>
       <article class="feat">
         <h3><a href="https://github.com/joesider9/eForecast_pipeline">eForecast</a></h3>
-        <p class="org">Python, PyTorch, TypeScript and React · maintainer</p>
-        <p>An application for building and managing wind and solar forecasting pipelines. It brings data preparation, model development, training, ensemble evaluation and monitoring into one workflow. It has a visual editor for neural networks with several input branches, global models beside models specialised for operating regimes, Optuna studies on CPU and GPU, and adapters for the Chronos-2, TimesFM and TiRex foundation models. Prediction intervals are calibrated on one slice of data and reported on a later holdout. A public snapshot is on GitHub; some capabilities remain private.</p>
+        <p class="org">4cast-team · Python, PyTorch, TypeScript and React · maintainer</p>
+        <p>An application for building and managing wind and solar forecasting pipelines. It brings data preparation, model development, training, ensemble evaluation and monitoring into one workflow, on top of the multimodal PyTorch framework I have developed at 4cast-team since 2018: temporal and spatial network branches, attention-based fusion and CLIP-style alignment of their encodings. It has a visual editor for neural networks with several input branches, global models beside models specialised for operating regimes, Optuna studies on CPU and GPU, and adapters for the Chronos-2, TimesFM and TiRex foundation models. Prediction intervals are calibrated on one slice of data and reported on a later holdout. A public snapshot is on GitHub; some capabilities remain private.</p>
         <ol class="chain" aria-label="The eForecast workflow">
           <li>Weather, measurements, calendar, images</li>
           <li>Datasets with a frozen temporal split</li>
@@ -529,6 +532,15 @@ footer p { max-width: 80ch; }
         <li><a class="name" href="https://github.com/joesider9/Image2Biomass">Image2Biomass</a><span>Entry for the Image2Biomass competition on Kaggle.</span><span class="tech">Jupyter, Python</span></li>
         <li><a class="name" href="https://github.com/joesider9/forecasting_library">forecasting_library</a><span>Earlier versions of the fuzzy ensemble forecasting platform, 2020–2021.</span><span class="tech">Python</span></li>
       </ul>
+
+      <table class="tbl areas">
+        <caption>Table II <span>Methods and tools</span></caption>
+        <tbody>
+          <tr><th scope="row">AI methods and architectures</th><td>Transformers, time-series foundation models, attention-based CNNs, LSTMs, RBF networks, fuzzy and deep clustering, XGBoost, LightGBM, random forests, ensembles, fine-tuning of pretrained models, feature engineering, probabilistic forecasting, adaptive learning</td></tr>
+          <tr><th scope="row">Multimodal and computer vision</th><td>Vision transformers, cross-attention, contrastive learning, GRIB weather data, Meteosat and Sentinel imagery, OpenCV, pixel and feature selection</td></tr>
+          <tr><th scope="row">ML systems</th><td>Python, PyTorch, TensorFlow, scikit-learn, Polars, PySpark, spaCy, Hugging Face, Llama, PEFT, LangChain, Optuna, Ray, MLflow, seaborn, AWS, Docker, Kubernetes, RabbitMQ, MongoDB, PostgreSQL, SQL, FastAPI, Linux, Git, uv, CI/CD, multi-GPU training</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
@@ -540,8 +552,8 @@ footer p { max-width: 80ch; }
         <div>
           <h3 class="sub">Teaching</h3>
           <ul class="plain">
-            <li><b>University of the Aegean</b>, Department of Financial and Management Engineering, 2021–2022. Instructor for Computer Programming (C), Scientific Programming in Python, and Data Analysis.</li>
-            <li><b>National Technical University of Athens</b>. Lectures on wind, solar and load forecasting for the Smart Grids Research Unit, and support for diploma theses at the School of Electrical and Computer Engineering since 2003.</li>
+            <li><b>University of the Aegean</b>, Department of Financial and Management Engineering, 2022. Instructor for Computer Programming (C), Scientific Programming in Python, and Data Analysis.</li>
+            <li><b>ICCS and National Technical University of Athens</b>. Teaching at ICCS in 2023–2024; lectures on wind, solar and load forecasting for the Smart Grids Research Unit, and support for diploma theses at the School of Electrical and Computer Engineering since 2003.</li>
             <li><b>Reviewing</b>. IEEE Transactions on Power Systems, IEEE Transactions on Sustainable Energy, IET Generation, Transmission &amp; Distribution, and Wind Engineering.</li>
           </ul>
         </div>
@@ -575,22 +587,22 @@ footer p { max-width: 80ch; }
             <li style="--v:92" title="2012: 92"><span>92</span></li>
             <li style="--v:101" title="2013: 101"><span>101</span></li>
             <li style="--v:124" title="2014: 124"><span>124</span></li>
-            <li style="--v:130" title="2015: 130"><span>130</span></li>
+            <li style="--v:131" title="2015: 131"><span>131</span></li>
             <li style="--v:99" title="2016: 99"><span>99</span></li>
             <li style="--v:124" title="2017: 124"><span>124</span></li>
-            <li style="--v:121" title="2018: 121"><span>121</span></li>
+            <li style="--v:122" title="2018: 122"><span>122</span></li>
             <li style="--v:110" title="2019: 110"><span>110</span></li>
             <li style="--v:117" title="2020: 117"><span>117</span></li>
             <li class="show" style="--v:149" title="2021: 149"><span>149</span></li>
-            <li style="--v:146" title="2022: 146"><span>146</span></li>
+            <li style="--v:147" title="2022: 147"><span>147</span></li>
             <li style="--v:118" title="2023: 118"><span>118</span></li>
             <li style="--v:118" title="2024: 118"><span>118</span></li>
             <li style="--v:104" title="2025: 104"><span>104</span></li>
-            <li class="show part" style="--v:71" title="2026, to 8 December: 71"><span>71</span></li>
+            <li class="show part" style="--v:71" title="2026, to 14 December: 71"><span>71</span></li>
           </ol>
           <div class="bars-x" aria-hidden="true"><span>2006</span><span>2011</span><span>2016</span><span>2021</span><span>2026</span></div>
         </div>
-        <figcaption><b>Fig. 2.</b> Citations per year, 2006–2026. Source: Google Scholar, 8 December 2026. The hatched bar is the year in progress.</figcaption>
+        <figcaption><b>Fig. 2.</b> Citations per year, 2006–2026. Source: Google Scholar, 14 December 2026. The hatched bar is the year in progress.</figcaption>
       </figure>
 
       <div class="filters">
@@ -633,13 +645,13 @@ footer p { max-width: 80ch; }
         <li id="ref-16" data-type="thesis" data-topics="wind"><span class="n">[16]</span><div class="c"><b>G. Sideratos</b>, “Development of wind power forecasting models using neural networks and fuzzy logic techniques” (in Greek), Ph.D. dissertation, School of Electrical and Computer Engineering, National Technical University of Athens, Athens, Greece, 2010.<div class="meta"><span><i class="dot wind"></i>Wind</span><span>Doctoral thesis</span></div></div></li>
         <li id="ref-17" data-type="conference" data-topics="solar load"><span class="n">[17]</span><div class="c">E. Kolentini, <b>G. Sideratos</b>, V. Rikos, and N. Hatziargyriou, “Developing a Matlab tool while exploiting neural networks for combined prediction of hour's ahead system load along with irradiation, to estimate the system load covered by PV integrated systems,” in <i>Proc. Int. Conf. Clean Electrical Power (ICCEP)</i>, Capri, Italy, Jun. 2009, pp. 182–186.<div class="meta"><span><i class="dot solar"></i>Solar</span><span><i class="dot load"></i>Load</span><span>Conference</span><a href="https://doi.org/10.1109/ICCEP.2009.5212061">doi:10.1109/ICCEP.2009.5212061</a></div></div></li>
         <li id="ref-18" data-type="journal" data-topics="wind"><span class="n">[18]</span><div class="c"><b>G. Sideratos</b> and N. D. Hatziargyriou, “An advanced radial base structure for wind power forecasting,” <i>Int. J. Power Energy Syst.</i>, vol. 28, no. 3, 2008.<div class="meta"><span><i class="dot wind"></i>Wind</span><span>Journal</span><a href="https://doi.org/10.2316/Journal.203.2008.3.203-3890">doi:10.2316/Journal.203.2008.3.203-3890</a></div></div></li>
-        <li id="ref-19" data-type="journal" data-topics="wind"><span class="n">[19]</span><div class="c"><b>G. Sideratos</b> and N. D. Hatziargyriou, “An advanced statistical method for wind power forecasting,” <i>IEEE Trans. Power Syst.</i>, vol. 22, no. 1, pp. 258–265, Feb. 2007.<div class="meta"><span><i class="dot wind"></i>Wind</span><span>Journal</span><span class="cites">866 citations</span><a href="https://doi.org/10.1109/TPWRS.2006.889078">doi:10.1109/TPWRS.2006.889078</a></div></div></li>
+        <li id="ref-19" data-type="journal" data-topics="wind"><span class="n">[19]</span><div class="c"><b>G. Sideratos</b> and N. D. Hatziargyriou, “An advanced statistical method for wind power forecasting,” <i>IEEE Trans. Power Syst.</i>, vol. 22, no. 1, pp. 258–265, Feb. 2007.<div class="meta"><span><i class="dot wind"></i>Wind</span><span>Journal</span><span class="cites">869 citations</span><a href="https://doi.org/10.1109/TPWRS.2006.889078">doi:10.1109/TPWRS.2006.889078</a></div></div></li>
         <li id="ref-20" data-type="conference" data-topics="wind"><span class="n">[20]</span><div class="c"><b>G. Sideratos</b> and N. Hatziargyriou, “Using radial basis neural networks to estimate wind power production,” in <i>Proc. IEEE Power Engineering Society General Meeting</i>, Jun. 2007, pp. 1–7.<div class="meta"><span><i class="dot wind"></i>Wind</span><span>Conference</span><span class="cites">97 citations</span><a href="https://doi.org/10.1109/PES.2007.385812">doi:10.1109/PES.2007.385812</a></div></div></li>
         <li id="ref-21" data-type="conference" data-topics="wind"><span class="n">[21]</span><div class="c"><b>G. Sideratos</b> and N. D. Hatziargyriou, “Application of radial basis function networks for wind power forecasting,” in <i>Proc. Int. Conf. Artificial Neural Networks (ICANN)</i>, Athens, Greece, Sep. 2006, pp. 726–735.<div class="meta"><span><i class="dot wind"></i>Wind</span><span>Conference</span><span class="cites">15 citations</span><a href="https://doi.org/10.1007/11840930_76">doi:10.1007/11840930_76</a></div></div></li>
         <li id="ref-22" data-type="conference" data-topics="wind"><span class="n">[22]</span><div class="c">X. Wang, <b>G. Sideratos</b>, N. Hatziargyriou, and L. H. Tsoukalas, “Wind speed forecasting for power system operational planning,” in <i>Proc. Int. Conf. Probabilistic Methods Applied to Power Systems (PMAPS)</i>, Ames, IA, USA, Sep. 2004.<div class="meta"><span><i class="dot wind"></i>Wind</span><span>Conference</span><span class="cites">108 citations</span></div></div></li>
         <li id="ref-23" data-type="conference" data-topics="load"><span class="n">[23]</span><div class="c">Z. Gontar, <b>G. Sideratos</b>, and N. Hatziargyriou, “Short-term load forecasting using radial basis function networks,” in <i>Proc. 3rd Hellenic Conf. Artificial Intelligence (SETN)</i>, Samos, Greece, May 2004, pp. 432–438.<div class="meta"><span><i class="dot load"></i>Load</span><span>Conference</span><span class="cites">11 citations</span><a href="https://doi.org/10.1007/978-3-540-24674-9_45">doi:10.1007/978-3-540-24674-9_45</a></div></div></li>
       </ol>
-      <p class="note">Citation counts of 10 or more are shown, from Google Scholar on 8 December 2026. Consortium papers from the ANEMOS and Smart4RES projects are on my <a href="https://scholar.google.com/citations?user=VQcFCgsAAAAJ&amp;hl=en">Google Scholar profile</a>.</p>
+      <p class="note">Citation counts of 10 or more are shown, from Google Scholar on 14 December 2026. Consortium papers from the ANEMOS and Smart4RES projects are on my <a href="https://scholar.google.com/citations?user=VQcFCgsAAAAJ&amp;hl=en">Google Scholar profile</a>.</p>
     </div>
   </section>
 
@@ -649,8 +661,8 @@ footer p { max-width: 80ch; }
       <h2>Biography and contact</h2>
       <div class="bio">
         <div class="prose">
-          <p><img class="bio-photo" src="portrait.jpg" width="480" height="600" alt="George Sideratos" loading="lazy"><b>George Sideratos</b> received the Diploma in electrical and computer engineering and the Ph.D. degree from the National Technical University of Athens (NTUA), Athens, Greece, in 2002 and 2010, respectively. He is a senior AI/ML scientist with the Smart Grids Research Unit (Smart RUE) of the Institute of Communications and Computer Systems (ICCS), NTUA. He has also worked for the Public Power Corporation, the National Centre for Scientific Research “Demokritos” and Suite5, and from 2019 to 2024 he ran an independent forecasting service for energy suppliers. His research interests include wind and solar power forecasting, load forecasting, probabilistic forecasting and deep learning for multimodal data.</p>
-          <p>The author is with the Smart Grids Research Unit (Smart RUE), School of Electrical and Computer Engineering, National Technical University of Athens, 9 Iroon Polytechniou St., 15773 Zografou, Athens, Greece.</p>
+          <p><img class="bio-photo" src="portrait.jpg" width="480" height="600" alt="George Sideratos" loading="lazy"><b>George Sideratos</b> received the Diploma in electrical and computer engineering and the Ph.D. degree in electrical engineering from the National Technical University of Athens (NTUA), Athens, Greece, in 2002 and 2010, respectively. He is the founder of 4cast-team, Athens, where he builds forecasting systems for grid operators and energy companies, and a senior AI/data scientist with the Smart Grids Research Unit (Smart RUE) of the Institute of Communications and Computer Systems (ICCS), NTUA. He has also worked for the Public Power Corporation, the National Centre for Scientific Research “Demokritos” and Suite5. His research interests include wind and solar power forecasting, load forecasting, probabilistic forecasting and deep learning for multimodal data.</p>
+          <p>The author is with 4cast-team, Athens, Greece, and with the Smart Grids Research Unit (Smart RUE), School of Electrical and Computer Engineering, National Technical University of Athens, 9 Iroon Polytechniou St., 15773 Zografou, Athens, Greece.</p>
         </div>
         <dl class="contact">
           <div><dt>E-mail</dt><dd><a href="mailto:joesider@power.ece.ntua.gr">joesider@power.ece.ntua.gr</a></dd></div>
@@ -658,6 +670,7 @@ footer p { max-width: 80ch; }
           <div><dt>GitHub</dt><dd><a href="https://github.com/joesider9">github.com/joesider9</a></dd></div>
           <div><dt>Google Scholar</dt><dd><a href="https://scholar.google.com/citations?user=VQcFCgsAAAAJ&amp;hl=en">Publication profile</a></dd></div>
           <div><dt>Laboratory</dt><dd><a href="https://www.smartrue.gr/">smartrue.gr</a></dd></div>
+          <div><dt>Languages</dt><dd>Greek (native), English (proficient)</dd></div>
         </dl>
       </div>
     </div>
@@ -667,12 +680,12 @@ footer p { max-width: 80ch; }
 
 <footer>
   <div class="wrap">
-    <p>© 2026 George Sideratos. Page updated 8 December 2026. Fig. 1 uses synthetic data; all other figures come from the sources named beside them.</p>
+    <p>© 2026 George Sideratos. Page updated 14 December 2026. Fig. 1 uses synthetic data; all other figures come from the sources named beside them.</p>
   </div>
 </footer>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"George Sideratos","alternateName":"Γιώργος Σιδεράτος","url":"https://joesider9.github.io/","image":"https://joesider9.github.io/portrait.jpg","jobTitle":"Senior AI/ML Scientist","affiliation":{"@type":"Organization","name":"Institute of Communications and Computer Systems, National Technical University of Athens"},"alumniOf":{"@type":"CollegeOrUniversity","name":"National Technical University of Athens"},"knowsAbout":["Wind power forecasting","Solar power forecasting","Load forecasting","Probabilistic forecasting","Deep learning"],"sameAs":["https://scholar.google.com/citations?user=VQcFCgsAAAAJ","https://github.com/joesider9","https://www.linkedin.com/in/george-sideratos-a95ab25/"]}
+{"@context":"https://schema.org","@type":"Person","name":"George Sideratos","alternateName":"Γιώργος Σιδεράτος","url":"https://joesider9.github.io/","image":"https://joesider9.github.io/portrait.jpg","jobTitle":"Senior AI/ML Scientist","worksFor":{"@type":"Organization","name":"4cast-team"},"affiliation":{"@type":"Organization","name":"Institute of Communications and Computer Systems, National Technical University of Athens"},"alumniOf":{"@type":"CollegeOrUniversity","name":"National Technical University of Athens"},"knowsAbout":["Wind power forecasting","Solar power forecasting","Load forecasting","Probabilistic forecasting","Deep learning"],"sameAs":["https://scholar.google.com/citations?user=VQcFCgsAAAAJ","https://github.com/joesider9","https://www.linkedin.com/in/george-sideratos-a95ab25/"]}
 </script>
 
 <script>
